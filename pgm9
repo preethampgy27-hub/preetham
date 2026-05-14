@@ -1,0 +1,16 @@
+name:devops pipeline
+on:
+push:
+branch:["main"]
+jobs:
+build:
+run-on:version
+steps
+name:checkout
+uses:setup/checkout@v4
+name:pythonfile
+uses:setup/pythonfile@v5
+with:
+python version:'3.14'
+name:pythonfile
+run:python.app.py
